@@ -1,0 +1,3328 @@
+fileFormatVersion: 2
+guid: dcc3731ed9552db40968c6f1d21ab7b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7510214483710615117
+    second: '!tf_insidebelly_doors_3_0'
+  - first:
+      213: 6723965175699643910
+    second: '!tf_insidebelly_doors_3_1'
+  - first:
+      213: -7520426997016454001
+    second: '!tf_insidebelly_doors_3_2'
+  - first:
+      213: -2718883516662237182
+    second: '!tf_insidebelly_doors_3_3'
+  - first:
+      213: 6813675079984150518
+    second: '!tf_insidebelly_doors_3_4'
+  - first:
+      213: 2344615880188619069
+    second: '!tf_insidebelly_doors_3_5'
+  - first:
+      213: 5376360884147512628
+    second: '!tf_insidebelly_doors_3_6'
+  - first:
+      213: 3128232544809599700
+    second: '!tf_insidebelly_doors_3_7'
+  - first:
+      213: -3983056886902118888
+    second: '!tf_insidebelly_doors_3_8'
+  - first:
+      213: -2317052827952757212
+    second: '!tf_insidebelly_doors_3_9'
+  - first:
+      213: 7413374048811781117
+    second: '!tf_insidebelly_doors_3_10'
+  - first:
+      213: -8199626258808236178
+    second: '!tf_insidebelly_doors_3_11'
+  - first:
+      213: 2068913005173847951
+    second: '!tf_insidebelly_doors_3_12'
+  - first:
+      213: -2444284244644456574
+    second: '!tf_insidebelly_doors_3_13'
+  - first:
+      213: 7608515267287760119
+    second: '!tf_insidebelly_doors_3_14'
+  - first:
+      213: -2020028411206226656
+    second: '!tf_insidebelly_doors_3_15'
+  - first:
+      213: -4211548242615855346
+    second: '!tf_insidebelly_doors_3_16'
+  - first:
+      213: -7023461826561047051
+    second: '!tf_insidebelly_doors_3_17'
+  - first:
+      213: -5342374111078806612
+    second: '!tf_insidebelly_doors_3_18'
+  - first:
+      213: 3650237710794688931
+    second: '!tf_insidebelly_doors_3_19'
+  - first:
+      213: -7878723025993779410
+    second: '!tf_insidebelly_doors_3_20'
+  - first:
+      213: 2464450198410395802
+    second: '!tf_insidebelly_doors_3_21'
+  - first:
+      213: -9155158110299881075
+    second: '!tf_insidebelly_doors_3_22'
+  - first:
+      213: -579997476399620798
+    second: '!tf_insidebelly_doors_3_23'
+  - first:
+      213: -4094260073682989034
+    second: '!tf_insidebelly_doors_3_24'
+  - first:
+      213: 4001193915702619367
+    second: '!tf_insidebelly_doors_3_25'
+  - first:
+      213: -5313200112412666871
+    second: '!tf_insidebelly_doors_3_26'
+  - first:
+      213: -6508193732278864475
+    second: '!tf_insidebelly_doors_3_27'
+  - first:
+      213: -8162489252905910260
+    second: '!tf_insidebelly_doors_3_28'
+  - first:
+      213: -8784853641952727749
+    second: '!tf_insidebelly_doors_3_29'
+  - first:
+      213: -7037223026227097073
+    second: '!tf_insidebelly_doors_3_30'
+  - first:
+      213: -6533099335670627307
+    second: '!tf_insidebelly_doors_3_31'
+  - first:
+      213: -657118965723514908
+    second: '!tf_insidebelly_doors_3_32'
+  - first:
+      213: 8271496913123754368
+    second: '!tf_insidebelly_doors_3_33'
+  - first:
+      213: 8872597492178430473
+    second: '!tf_insidebelly_doors_3_34'
+  - first:
+      213: 8825749857290532358
+    second: '!tf_insidebelly_doors_3_35'
+  - first:
+      213: 5816688578948748850
+    second: '!tf_insidebelly_doors_3_36'
+  - first:
+      213: 7538905629733143588
+    second: '!tf_insidebelly_doors_3_37'
+  - first:
+      213: 3548249277409682571
+    second: '!tf_insidebelly_doors_3_38'
+  - first:
+      213: -748036162305271019
+    second: '!tf_insidebelly_doors_3_39'
+  - first:
+      213: -1339587831913453294
+    second: '!tf_insidebelly_doors_3_40'
+  - first:
+      213: 3654380531584118025
+    second: '!tf_insidebelly_doors_3_41'
+  - first:
+      213: 817233051308816453
+    second: '!tf_insidebelly_doors_3_42'
+  - first:
+      213: -8524438550758650590
+    second: '!tf_insidebelly_doors_3_43'
+  - first:
+      213: 8795236334500955216
+    second: '!tf_insidebelly_doors_3_44'
+  - first:
+      213: 7938131402040147487
+    second: '!tf_insidebelly_doors_3_45'
+  - first:
+      213: 3040853237227064128
+    second: '!tf_insidebelly_doors_3_46'
+  - first:
+      213: -5354025565378433274
+    second: '!tf_insidebelly_doors_3_47'
+  - first:
+      213: 1820165756622149875
+    second: '!tf_insidebelly_doors_3_48'
+  - first:
+      213: 8427625480631048433
+    second: '!tf_insidebelly_doors_3_49'
+  - first:
+      213: 4023660352938299159
+    second: '!tf_insidebelly_doors_3_50'
+  - first:
+      213: 9221666450869717922
+    second: '!tf_insidebelly_doors_3_51'
+  - first:
+      213: -101642546595006414
+    second: '!tf_insidebelly_doors_3_52'
+  - first:
+      213: -8823698823878440753
+    second: '!tf_insidebelly_doors_3_53'
+  - first:
+      213: -4489696376337938813
+    second: '!tf_insidebelly_doors_3_54'
+  - first:
+      213: -7662441320241696857
+    second: '!tf_insidebelly_doors_3_55'
+  - first:
+      213: 2818314707965290315
+    second: '!tf_insidebelly_doors_3_56'
+  - first:
+      213: 8908291685033562539
+    second: '!tf_insidebelly_doors_3_57'
+  - first:
+      213: -7203818856288027451
+    second: '!tf_insidebelly_doors_3_58'
+  - first:
+      213: 3597751157772237079
+    second: '!tf_insidebelly_doors_3_59'
+  - first:
+      213: 1271145068742804815
+    second: '!tf_insidebelly_doors_3_60'
+  - first:
+      213: -3746344861457132874
+    second: '!tf_insidebelly_doors_3_61'
+  - first:
+      213: 2552923857650290040
+    second: '!tf_insidebelly_doors_3_62'
+  - first:
+      213: 4656685696250442686
+    second: '!tf_insidebelly_doors_3_63'
+  - first:
+      213: -5004487337259624606
+    second: '!tf_insidebelly_doors_3_64'
+  - first:
+      213: -6412633745265946020
+    second: '!tf_insidebelly_doors_3_65'
+  - first:
+      213: 7078109234908580416
+    second: '!tf_insidebelly_doors_3_66'
+  - first:
+      213: -3043263626144891746
+    second: '!tf_insidebelly_doors_3_67'
+  - first:
+      213: 4189305343431730472
+    second: '!tf_insidebelly_doors_3_68'
+  - first:
+      213: -3288617769533666533
+    second: '!tf_insidebelly_doors_3_69'
+  - first:
+      213: 5604061882329118230
+    second: '!tf_insidebelly_doors_3_70'
+  - first:
+      213: 426906809248478201
+    second: '!tf_insidebelly_doors_3_71'
+  - first:
+      213: 8669247765044646922
+    second: '!tf_insidebelly_doors_3_72'
+  - first:
+      213: -6061762885716959141
+    second: '!tf_insidebelly_doors_3_73'
+  - first:
+      213: 4693607158276372288
+    second: '!tf_insidebelly_doors_3_74'
+  - first:
+      213: 2634663235745792640
+    second: '!tf_insidebelly_doors_3_75'
+  - first:
+      213: -7039649422755743131
+    second: '!tf_insidebelly_doors_3_76'
+  - first:
+      213: 2866458923497420012
+    second: '!tf_insidebelly_doors_3_77'
+  - first:
+      213: -3368280211016109898
+    second: '!tf_insidebelly_doors_3_78'
+  - first:
+      213: -1965215126697685913
+    second: '!tf_insidebelly_doors_3_79'
+  - first:
+      213: -7694192289470997318
+    second: '!tf_insidebelly_doors_3_80'
+  - first:
+      213: -245786275259886814
+    second: '!tf_insidebelly_doors_3_81'
+  - first:
+      213: -2191350147112048078
+    second: '!tf_insidebelly_doors_3_82'
+  - first:
+      213: 5660042164541190238
+    second: '!tf_insidebelly_doors_3_83'
+  - first:
+      213: 3740599237030990874
+    second: '!tf_insidebelly_doors_3_84'
+  - first:
+      213: 3443104496628209394
+    second: '!tf_insidebelly_doors_3_85'
+  - first:
+      213: -5520429027771772155
+    second: '!tf_insidebelly_doors_3_86'
+  - first:
+      213: -7094906202297050808
+    second: '!tf_insidebelly_doors_3_87'
+  - first:
+      213: -7913695594809613679
+    second: '!tf_insidebelly_doors_3_88'
+  - first:
+      213: -5777539211679418837
+    second: '!tf_insidebelly_doors_3_89'
+  - first:
+      213: 6457834845402231317
+    second: '!tf_insidebelly_doors_3_90'
+  - first:
+      213: 2793639287312110664
+    second: '!tf_insidebelly_doors_3_91'
+  - first:
+      213: 4477700934105184186
+    second: '!tf_insidebelly_doors_3_92'
+  - first:
+      213: -491033984091939632
+    second: '!tf_insidebelly_doors_3_93'
+  - first:
+      213: 114087833313451332
+    second: '!tf_insidebelly_doors_3_94'
+  - first:
+      213: 3475801204999412988
+    second: '!tf_insidebelly_doors_3_95'
+  - first:
+      213: -1064987600144890848
+    second: '!tf_insidebelly_doors_3_96'
+  - first:
+      213: 3238859097287720740
+    second: '!tf_insidebelly_doors_3_97'
+  - first:
+      213: 8303783928013471209
+    second: '!tf_insidebelly_doors_3_98'
+  - first:
+      213: -1969121300636194859
+    second: '!tf_insidebelly_doors_3_99'
+  - first:
+      213: -3902951455869739544
+    second: '!tf_insidebelly_doors_3_100'
+  - first:
+      213: 2942756170536960712
+    second: '!tf_insidebelly_doors_3_101'
+  - first:
+      213: 6373725078037509455
+    second: '!tf_insidebelly_doors_3_102'
+  - first:
+      213: -2604563507876098957
+    second: '!tf_insidebelly_doors_3_103'
+  - first:
+      213: -2312864270672702167
+    second: '!tf_insidebelly_doors_3_104'
+  - first:
+      213: -264963563664846469
+    second: '!tf_insidebelly_doors_3_105'
+  - first:
+      213: 7424350632584822151
+    second: '!tf_insidebelly_doors_3_106'
+  - first:
+      213: -2953304129987840326
+    second: '!tf_insidebelly_doors_3_107'
+  - first:
+      213: 5490598011780007198
+    second: '!tf_insidebelly_doors_3_108'
+  - first:
+      213: -3669848391916266067
+    second: '!tf_insidebelly_doors_3_109'
+  - first:
+      213: 7960738974366101639
+    second: '!tf_insidebelly_doors_3_110'
+  - first:
+      213: -6070235842549759972
+    second: '!tf_insidebelly_doors_3_111'
+  - first:
+      213: 4948605649224505110
+    second: '!tf_insidebelly_doors_3_112'
+  - first:
+      213: -6711274051889914975
+    second: '!tf_insidebelly_doors_3_113'
+  - first:
+      213: -1795561771586775722
+    second: '!tf_insidebelly_doors_3_114'
+  - first:
+      213: 7953263126978196720
+    second: '!tf_insidebelly_doors_3_115'
+  - first:
+      213: 7011001863433376878
+    second: '!tf_insidebelly_doors_3_116'
+  - first:
+      213: 8395758452630813961
+    second: '!tf_insidebelly_doors_3_117'
+  - first:
+      213: 1364987934947139106
+    second: '!tf_insidebelly_doors_3_118'
+  - first:
+      213: -5673446424008493376
+    second: '!tf_insidebelly_doors_3_119'
+  - first:
+      213: -2833943109343086839
+    second: '!tf_insidebelly_doors_3_120'
+  - first:
+      213: 8956814108811439309
+    second: '!tf_insidebelly_doors_3_121'
+  - first:
+      213: -5476503394979573235
+    second: '!tf_insidebelly_doors_3_122'
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_0'
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 383
+        width: 289
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b16f67c7bb56c790800000000000000
+      internalID: -7510214483710615117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_1'
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 677
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e9ca3c3b2505d50800000000000000
+      internalID: 6723965175699643910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_2'
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 677
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c939bbd7312a790800000000000000
+      internalID: -7520426997016454001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_3'
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 677
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208beabc8d5944ad0800000000000000
+      internalID: -2718883516662237182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_4'
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 677
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7f26582690f8e50800000000000000
+      internalID: 6813675079984150518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_5'
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 677
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39e16188bfb98020800000000000000
+      internalID: 2344615880188619069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_6'
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 677
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435eaeb2dbbac9a40800000000000000
+      internalID: 5376360884147512628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_7'
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 581
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d24138ece6b96b20800000000000000
+      internalID: 3128232544809599700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_8'
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 581
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816a6005dd659b8c0800000000000000
+      internalID: -3983056886902118888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_9'
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 581
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426cf00babc28dfd0800000000000000
+      internalID: -2317052827952757212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_10'
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 581
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb868e6b6891e660800000000000000
+      internalID: 7413374048811781117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_11'
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 581
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6715c07c53153e80800000000000000
+      internalID: -8199626258808236178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_12'
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 581
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87b298aa6146bc10800000000000000
+      internalID: 2068913005173847951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_13'
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 485
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28712eb0e68241ed0800000000000000
+      internalID: -2444284244644456574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_14'
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 485
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fcb2dee250e69960800000000000000
+      internalID: 7608515267287760119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_15'
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 485
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d2bd1dcda67f3e0800000000000000
+      internalID: -2020028411206226656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_16'
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 485
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e071674ef239d85c0800000000000000
+      internalID: -4211548242615855346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_17'
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 485
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5005e3ea6a78e90800000000000000
+      internalID: -7023461826561047051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_18'
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 485
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab87e31d031cd5b0800000000000000
+      internalID: -5342374111078806612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_19'
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 389
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a907a1bbdf38a230800000000000000
+      internalID: 3650237710794688931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_20'
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 389
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2733ffa62729a290800000000000000
+      internalID: -7878723025993779410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_21'
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 389
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9084e2f56c733220800000000000000
+      internalID: 2464450198410395802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_22'
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 389
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d810a0d643852f080800000000000000
+      internalID: -9155158110299881075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_23'
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 389
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24dd3904e5f63f7f0800000000000000
+      internalID: -579997476399620798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_24'
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 389
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6109f02c7244e27c0800000000000000
+      internalID: -4094260073682989034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_25'
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 362
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eca8e6caa8178730800000000000000
+      internalID: 4001193915702619367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_26'
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 362
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904d317f5a8b346b0800000000000000
+      internalID: -5313200112412666871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_27'
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 362
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5381a48404ea5a0800000000000000
+      internalID: -6508193732278864475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_28'
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 362
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00899d654309be80800000000000000
+      internalID: -8162489252905910260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_29'
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 362
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d6c93282ee51680800000000000000
+      internalID: -8784853641952727749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_30'
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 362
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02d88441f2c65e90800000000000000
+      internalID: -7037223026227097073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_31'
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 350
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514030f94c4c555a0800000000000000
+      internalID: -6533099335670627307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_32'
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 323
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7b0e048c171e6f0800000000000000
+      internalID: -657118965723514908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_33'
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 350
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0814b734e924ac270800000000000000
+      internalID: 8271496913123754368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_34'
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 323
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a215cf86cc12b70800000000000000
+      internalID: 8872597492178430473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_35'
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 350
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606b1400cbc5b7a70800000000000000
+      internalID: 8825749857290532358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_36'
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 323
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236df45c17709b050800000000000000
+      internalID: 5816688578948748850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_37'
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 350
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424cf673ab29f9860800000000000000
+      internalID: 7538905629733143588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_38'
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 323
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b846a8a1be9ed3130800000000000000
+      internalID: 3548249277409682571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_39'
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 350
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bd5aad2117e95f0800000000000000
+      internalID: -748036162305271019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_40'
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 323
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219ec5dd6f3d86de0800000000000000
+      internalID: -1339587831913453294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_41'
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 350
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90dac235bb7f6b230800000000000000
+      internalID: 3654380531584118025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_42'
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 323
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54878f95125675b00800000000000000
+      internalID: 817233051308816453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_43'
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 314
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d82607d4c13b980800000000000000
+      internalID: -8524438550758650590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_44'
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 317
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054c989d8d4fe0a70800000000000000
+      internalID: 8795236334500955216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_45'
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 314
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ef9feb378e92e60800000000000000
+      internalID: 7938131402040147487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_46'
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 317
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b040b78e7433a20800000000000000
+      internalID: 3040853237227064128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_47'
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 314
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f22497d1ea2b5b0800000000000000
+      internalID: -5354025565378433274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_48'
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 317
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f81bcbac17824910800000000000000
+      internalID: 1820165756622149875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_49'
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 314
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f85b0129b0f4f470800000000000000
+      internalID: 8427625480631048433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_50'
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 317
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fc5b1d5c9e6d730800000000000000
+      internalID: 4023660352938299159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_51'
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 314
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab0a3157c0f9ff70800000000000000
+      internalID: 9221666450869717922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_52'
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 317
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238732474a4e69ef0800000000000000
+      internalID: -101642546595006414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_53'
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 314
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc881bd6baceb8580800000000000000
+      internalID: -8823698823878440753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_54'
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 317
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386c403eee461b1c0800000000000000
+      internalID: -4489696376337938813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_55'
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 287
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afe7b2773a89a590800000000000000
+      internalID: -7662441320241696857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_56'
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 287
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47a7897b4aac1720800000000000000
+      internalID: 2818314707965290315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_57'
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 236
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1ddf1e61c90ab70800000000000000
+      internalID: 8908291685033562539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_58'
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 260
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ccf0bceae4e60c90800000000000000
+      internalID: -7203818856288027451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_59'
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 236
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719b345cd97cde130800000000000000
+      internalID: 3597751157772237079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_60'
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 260
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45876884b304a110800000000000000
+      internalID: 1271145068742804815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_61'
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 236
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2dcbe823f420cc0800000000000000
+      internalID: -3746344861457132874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_62'
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 260
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d8dd9f8becd6320800000000000000
+      internalID: 2552923857650290040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_63'
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 236
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb376a3f7fedf9040800000000000000
+      internalID: 4656685696250442686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_64'
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 260
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26713bb184d7c8ab0800000000000000
+      internalID: -5004487337259624606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_65'
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 236
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c529db2959fb107a0800000000000000
+      internalID: -6412633745265946020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_66'
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 260
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a432409de7a3260800000000000000
+      internalID: 7078109234908580416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_67'
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 236
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c34cd1bd724c5d0800000000000000
+      internalID: -3043263626144891746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_68'
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 260
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825e4e29307632a30800000000000000
+      internalID: 4189305343431730472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_69'
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 218
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b88ecff8b7c52d0800000000000000
+      internalID: -3288617769533666533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_70'
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 218
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616b8832790a5cd40800000000000000
+      internalID: 5604061882329118230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_71'
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 218
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3737d2b7dace500800000000000000
+      internalID: 426906809248478201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_72'
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 218
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04d55129ea5f4870800000000000000
+      internalID: 8669247765044646922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_73'
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 218
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50a134a5ca40eba0800000000000000
+      internalID: -6061762885716959141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_74'
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 218
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0473b48b7da032140800000000000000
+      internalID: 4693607158276372288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_75'
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 191
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082c86df044309420800000000000000
+      internalID: 2634663235745792640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_76'
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 191
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a3c5dc5242e4e90800000000000000
+      internalID: -7039649422755743131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_77'
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 146
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4ff4a2435b7c720800000000000000
+      internalID: 2866458923497420012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_78'
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 155
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b038667ef67141d0800000000000000
+      internalID: -3368280211016109898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_79'
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 146
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76cc5f121472ab4e0800000000000000
+      internalID: -1965215126697685913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_80'
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 155
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc1888d0ecb83590800000000000000
+      internalID: -7694192289470997318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_81'
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 146
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223d7745faac69cf0800000000000000
+      internalID: -245786275259886814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_82'
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 155
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ae2e6c6a2c691e0800000000000000
+      internalID: -2191350147112048078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_83'
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 146
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50f5374c528c8e40800000000000000
+      internalID: 5660042164541190238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_84'
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 155
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a145452003749e330800000000000000
+      internalID: 3740599237030990874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_85'
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 146
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6131e1c4d58cf20800000000000000
+      internalID: 3443104496628209394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_86'
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 155
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50398e73c0f7363b0800000000000000
+      internalID: -5520429027771772155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_87'
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 146
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8495e514664d98d90800000000000000
+      internalID: -7094906202297050808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_88'
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 155
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192accaf8c7ec2290800000000000000
+      internalID: -7913695594809613679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_89'
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 125
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2635fb92be02dfa0800000000000000
+      internalID: -5777539211679418837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_90'
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 125
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512f65aa396de9950800000000000000
+      internalID: 6457834845402231317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_91'
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 125
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84450d6612005c620800000000000000
+      internalID: 2793639287312110664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_92'
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 125
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab736c3964df32e30800000000000000
+      internalID: 4477700934105184186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_93'
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 125
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc1e8d613f7f29f0800000000000000
+      internalID: -491033984091939632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_94'
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 125
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d97d9a742559100800000000000000
+      internalID: 114087833313451332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_95'
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 95
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc5dd5c7c68c3030800000000000000
+      internalID: 3475801204999412988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_96'
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 95
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0240b239b676831f0800000000000000
+      internalID: -1064987600144890848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_97'
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 56
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f7063503db2fc20800000000000000
+      internalID: 3238859097287720740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_98'
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 65
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed37d8bc77fc3370800000000000000
+      internalID: 8303783928013471209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_99'
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 56
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7ace32c964ca4e0800000000000000
+      internalID: -1969121300636194859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_100'
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 65
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed5a41645ee5d9c0800000000000000
+      internalID: -3902951455869739544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_101'
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 56
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2c17d4525c6d820800000000000000
+      internalID: 2942756170536960712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_102'
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 65
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45bc646035047850800000000000000
+      internalID: 6373725078037509455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_103'
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 56
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c89160a4bbadbd0800000000000000
+      internalID: -2604563507876098957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_104'
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 65
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9255cdc233e07efd0800000000000000
+      internalID: -2312864270672702167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_105'
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 56
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71d55dea09a25cf0800000000000000
+      internalID: -264963563664846469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_106'
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 65
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d3a2f7097980760800000000000000
+      internalID: 7424350632584822151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_107'
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 56
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab671628a81c307d0800000000000000
+      internalID: -2953304129987840326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_108'
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 65
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e150d902dc5823c40800000000000000
+      internalID: 5490598011780007198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_109'
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 35
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadda4cc454121dc0800000000000000
+      internalID: -3669848391916266067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_110'
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 26
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780f2bc5be93a7e60800000000000000
+      internalID: 7960738974366101639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_111'
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 35
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c104af5a9a032cba0800000000000000
+      internalID: -6070235842549759972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_112'
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 26
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617948f7e9afca440800000000000000
+      internalID: 4948605649224505110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_113'
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 35
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab1ec2cec3ccd2a0800000000000000
+      internalID: -6711274051889914975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_114'
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 26
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6559c400512e417e0800000000000000
+      internalID: -1795561771586775722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_115'
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 35
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f47fb00daaaf5e60800000000000000
+      internalID: 7953263126978196720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_116'
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 26
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e645c858c051c4160800000000000000
+      internalID: 7011001863433376878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_117'
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 35
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90dfa0d74d9b38470800000000000000
+      internalID: 8395758452630813961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_118'
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 26
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ed7397b4961f210800000000000000
+      internalID: 1364987934947139106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_119'
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 35
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c673cc598ed341b0800000000000000
+      internalID: -5673446424008493376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_120'
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 26
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90770f5c1cfcba8d0800000000000000
+      internalID: -2833943109343086839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_121'
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 0
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcca9ea0afefc4c70800000000000000
+      internalID: 8956814108811439309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_doors_3_122'
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 0
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0295039d2d8ff3b0800000000000000
+      internalID: -5476503394979573235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      '!tf_insidebelly_doors_3_0': -7510214483710615117
+      '!tf_insidebelly_doors_3_1': 6723965175699643910
+      '!tf_insidebelly_doors_3_10': 7413374048811781117
+      '!tf_insidebelly_doors_3_100': -3902951455869739544
+      '!tf_insidebelly_doors_3_101': 2942756170536960712
+      '!tf_insidebelly_doors_3_102': 6373725078037509455
+      '!tf_insidebelly_doors_3_103': -2604563507876098957
+      '!tf_insidebelly_doors_3_104': -2312864270672702167
+      '!tf_insidebelly_doors_3_105': -264963563664846469
+      '!tf_insidebelly_doors_3_106': 7424350632584822151
+      '!tf_insidebelly_doors_3_107': -2953304129987840326
+      '!tf_insidebelly_doors_3_108': 5490598011780007198
+      '!tf_insidebelly_doors_3_109': -3669848391916266067
+      '!tf_insidebelly_doors_3_11': -8199626258808236178
+      '!tf_insidebelly_doors_3_110': 7960738974366101639
+      '!tf_insidebelly_doors_3_111': -6070235842549759972
+      '!tf_insidebelly_doors_3_112': 4948605649224505110
+      '!tf_insidebelly_doors_3_113': -6711274051889914975
+      '!tf_insidebelly_doors_3_114': -1795561771586775722
+      '!tf_insidebelly_doors_3_115': 7953263126978196720
+      '!tf_insidebelly_doors_3_116': 7011001863433376878
+      '!tf_insidebelly_doors_3_117': 8395758452630813961
+      '!tf_insidebelly_doors_3_118': 1364987934947139106
+      '!tf_insidebelly_doors_3_119': -5673446424008493376
+      '!tf_insidebelly_doors_3_12': 2068913005173847951
+      '!tf_insidebelly_doors_3_120': -2833943109343086839
+      '!tf_insidebelly_doors_3_121': 8956814108811439309
+      '!tf_insidebelly_doors_3_122': -5476503394979573235
+      '!tf_insidebelly_doors_3_13': -2444284244644456574
+      '!tf_insidebelly_doors_3_14': 7608515267287760119
+      '!tf_insidebelly_doors_3_15': -2020028411206226656
+      '!tf_insidebelly_doors_3_16': -4211548242615855346
+      '!tf_insidebelly_doors_3_17': -7023461826561047051
+      '!tf_insidebelly_doors_3_18': -5342374111078806612
+      '!tf_insidebelly_doors_3_19': 3650237710794688931
+      '!tf_insidebelly_doors_3_2': -7520426997016454001
+      '!tf_insidebelly_doors_3_20': -7878723025993779410
+      '!tf_insidebelly_doors_3_21': 2464450198410395802
+      '!tf_insidebelly_doors_3_22': -9155158110299881075
+      '!tf_insidebelly_doors_3_23': -579997476399620798
+      '!tf_insidebelly_doors_3_24': -4094260073682989034
+      '!tf_insidebelly_doors_3_25': 4001193915702619367
+      '!tf_insidebelly_doors_3_26': -5313200112412666871
+      '!tf_insidebelly_doors_3_27': -6508193732278864475
+      '!tf_insidebelly_doors_3_28': -8162489252905910260
+      '!tf_insidebelly_doors_3_29': -8784853641952727749
+      '!tf_insidebelly_doors_3_3': -2718883516662237182
+      '!tf_insidebelly_doors_3_30': -7037223026227097073
+      '!tf_insidebelly_doors_3_31': -6533099335670627307
+      '!tf_insidebelly_doors_3_32': -657118965723514908
+      '!tf_insidebelly_doors_3_33': 8271496913123754368
+      '!tf_insidebelly_doors_3_34': 8872597492178430473
+      '!tf_insidebelly_doors_3_35': 8825749857290532358
+      '!tf_insidebelly_doors_3_36': 5816688578948748850
+      '!tf_insidebelly_doors_3_37': 7538905629733143588
+      '!tf_insidebelly_doors_3_38': 3548249277409682571
+      '!tf_insidebelly_doors_3_39': -748036162305271019
+      '!tf_insidebelly_doors_3_4': 6813675079984150518
+      '!tf_insidebelly_doors_3_40': -1339587831913453294
+      '!tf_insidebelly_doors_3_41': 3654380531584118025
+      '!tf_insidebelly_doors_3_42': 817233051308816453
+      '!tf_insidebelly_doors_3_43': -8524438550758650590
+      '!tf_insidebelly_doors_3_44': 8795236334500955216
+      '!tf_insidebelly_doors_3_45': 7938131402040147487
+      '!tf_insidebelly_doors_3_46': 3040853237227064128
+      '!tf_insidebelly_doors_3_47': -5354025565378433274
+      '!tf_insidebelly_doors_3_48': 1820165756622149875
+      '!tf_insidebelly_doors_3_49': 8427625480631048433
+      '!tf_insidebelly_doors_3_5': 2344615880188619069
+      '!tf_insidebelly_doors_3_50': 4023660352938299159
+      '!tf_insidebelly_doors_3_51': 9221666450869717922
+      '!tf_insidebelly_doors_3_52': -101642546595006414
+      '!tf_insidebelly_doors_3_53': -8823698823878440753
+      '!tf_insidebelly_doors_3_54': -4489696376337938813
+      '!tf_insidebelly_doors_3_55': -7662441320241696857
+      '!tf_insidebelly_doors_3_56': 2818314707965290315
+      '!tf_insidebelly_doors_3_57': 8908291685033562539
+      '!tf_insidebelly_doors_3_58': -7203818856288027451
+      '!tf_insidebelly_doors_3_59': 3597751157772237079
+      '!tf_insidebelly_doors_3_6': 5376360884147512628
+      '!tf_insidebelly_doors_3_60': 1271145068742804815
+      '!tf_insidebelly_doors_3_61': -3746344861457132874
+      '!tf_insidebelly_doors_3_62': 2552923857650290040
+      '!tf_insidebelly_doors_3_63': 4656685696250442686
+      '!tf_insidebelly_doors_3_64': -5004487337259624606
+      '!tf_insidebelly_doors_3_65': -6412633745265946020
+      '!tf_insidebelly_doors_3_66': 7078109234908580416
+      '!tf_insidebelly_doors_3_67': -3043263626144891746
+      '!tf_insidebelly_doors_3_68': 4189305343431730472
+      '!tf_insidebelly_doors_3_69': -3288617769533666533
+      '!tf_insidebelly_doors_3_7': 3128232544809599700
+      '!tf_insidebelly_doors_3_70': 5604061882329118230
+      '!tf_insidebelly_doors_3_71': 426906809248478201
+      '!tf_insidebelly_doors_3_72': 8669247765044646922
+      '!tf_insidebelly_doors_3_73': -6061762885716959141
+      '!tf_insidebelly_doors_3_74': 4693607158276372288
+      '!tf_insidebelly_doors_3_75': 2634663235745792640
+      '!tf_insidebelly_doors_3_76': -7039649422755743131
+      '!tf_insidebelly_doors_3_77': 2866458923497420012
+      '!tf_insidebelly_doors_3_78': -3368280211016109898
+      '!tf_insidebelly_doors_3_79': -1965215126697685913
+      '!tf_insidebelly_doors_3_8': -3983056886902118888
+      '!tf_insidebelly_doors_3_80': -7694192289470997318
+      '!tf_insidebelly_doors_3_81': -245786275259886814
+      '!tf_insidebelly_doors_3_82': -2191350147112048078
+      '!tf_insidebelly_doors_3_83': 5660042164541190238
+      '!tf_insidebelly_doors_3_84': 3740599237030990874
+      '!tf_insidebelly_doors_3_85': 3443104496628209394
+      '!tf_insidebelly_doors_3_86': -5520429027771772155
+      '!tf_insidebelly_doors_3_87': -7094906202297050808
+      '!tf_insidebelly_doors_3_88': -7913695594809613679
+      '!tf_insidebelly_doors_3_89': -5777539211679418837
+      '!tf_insidebelly_doors_3_9': -2317052827952757212
+      '!tf_insidebelly_doors_3_90': 6457834845402231317
+      '!tf_insidebelly_doors_3_91': 2793639287312110664
+      '!tf_insidebelly_doors_3_92': 4477700934105184186
+      '!tf_insidebelly_doors_3_93': -491033984091939632
+      '!tf_insidebelly_doors_3_94': 114087833313451332
+      '!tf_insidebelly_doors_3_95': 3475801204999412988
+      '!tf_insidebelly_doors_3_96': -1064987600144890848
+      '!tf_insidebelly_doors_3_97': 3238859097287720740
+      '!tf_insidebelly_doors_3_98': 8303783928013471209
+      '!tf_insidebelly_doors_3_99': -1969121300636194859
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

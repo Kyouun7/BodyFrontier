@@ -1,0 +1,2470 @@
+fileFormatVersion: 2
+guid: 92dd4fc6319f74c458d610a7367e35b7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 880604814256179819
+    second: '!tf_insidebelly_tentacle_1_0'
+  - first:
+      213: 3138823826317832753
+    second: '!tf_insidebelly_tentacle_1_1'
+  - first:
+      213: -2706280660090251919
+    second: '!tf_insidebelly_tentacle_1_2'
+  - first:
+      213: 3081180620305858664
+    second: '!tf_insidebelly_tentacle_1_3'
+  - first:
+      213: -225539487459923272
+    second: '!tf_insidebelly_tentacle_1_4'
+  - first:
+      213: 8686629382715752352
+    second: '!tf_insidebelly_tentacle_1_5'
+  - first:
+      213: 6831197385211660638
+    second: '!tf_insidebelly_tentacle_1_6'
+  - first:
+      213: 2934614462512835209
+    second: '!tf_insidebelly_tentacle_1_7'
+  - first:
+      213: -88812648648719161
+    second: '!tf_insidebelly_tentacle_1_8'
+  - first:
+      213: 4567607763398072110
+    second: '!tf_insidebelly_tentacle_1_9'
+  - first:
+      213: -1385848718296341000
+    second: '!tf_insidebelly_tentacle_1_10'
+  - first:
+      213: -2382198506917038972
+    second: '!tf_insidebelly_tentacle_1_11'
+  - first:
+      213: -7444150555118468746
+    second: '!tf_insidebelly_tentacle_1_12'
+  - first:
+      213: 5231244453800911099
+    second: '!tf_insidebelly_tentacle_1_13'
+  - first:
+      213: 5983515798537102447
+    second: '!tf_insidebelly_tentacle_1_14'
+  - first:
+      213: 6047711461866804816
+    second: '!tf_insidebelly_tentacle_1_15'
+  - first:
+      213: -643190737743961156
+    second: '!tf_insidebelly_tentacle_1_16'
+  - first:
+      213: 2652549287064756809
+    second: '!tf_insidebelly_tentacle_1_17'
+  - first:
+      213: 3009846969844875352
+    second: '!tf_insidebelly_tentacle_1_18'
+  - first:
+      213: -8283460973555620222
+    second: '!tf_insidebelly_tentacle_1_19'
+  - first:
+      213: 5277207737455690231
+    second: '!tf_insidebelly_tentacle_1_20'
+  - first:
+      213: 4047778541509868363
+    second: '!tf_insidebelly_tentacle_1_21'
+  - first:
+      213: 8377104027268648592
+    second: '!tf_insidebelly_tentacle_1_22'
+  - first:
+      213: -8804834009375170018
+    second: '!tf_insidebelly_tentacle_1_23'
+  - first:
+      213: -7104904749616661691
+    second: '!tf_insidebelly_tentacle_1_24'
+  - first:
+      213: -3760405770070622571
+    second: '!tf_insidebelly_tentacle_1_25'
+  - first:
+      213: 8799860809156816840
+    second: '!tf_insidebelly_tentacle_1_26'
+  - first:
+      213: 3322804443295961455
+    second: '!tf_insidebelly_tentacle_1_27'
+  - first:
+      213: 3178152234565320956
+    second: '!tf_insidebelly_tentacle_1_28'
+  - first:
+      213: -2792529244049477576
+    second: '!tf_insidebelly_tentacle_1_29'
+  - first:
+      213: -2582557950675272466
+    second: '!tf_insidebelly_tentacle_1_30'
+  - first:
+      213: 2101939685947214589
+    second: '!tf_insidebelly_tentacle_1_31'
+  - first:
+      213: -7039986443853864858
+    second: '!tf_insidebelly_tentacle_1_32'
+  - first:
+      213: 1459410902653874408
+    second: '!tf_insidebelly_tentacle_1_33'
+  - first:
+      213: -7918219684684094218
+    second: '!tf_insidebelly_tentacle_1_34'
+  - first:
+      213: 3008361622689923470
+    second: '!tf_insidebelly_tentacle_1_35'
+  - first:
+      213: -5956283313413138405
+    second: '!tf_insidebelly_tentacle_1_36'
+  - first:
+      213: -7205877604632660311
+    second: '!tf_insidebelly_tentacle_1_37'
+  - first:
+      213: 7956122359146063107
+    second: '!tf_insidebelly_tentacle_1_38'
+  - first:
+      213: 2724007778989700829
+    second: '!tf_insidebelly_tentacle_1_39'
+  - first:
+      213: -2642752337016113880
+    second: '!tf_insidebelly_tentacle_1_40'
+  - first:
+      213: 5106796603778399430
+    second: '!tf_insidebelly_tentacle_1_41'
+  - first:
+      213: 5205855596161114975
+    second: '!tf_insidebelly_tentacle_1_42'
+  - first:
+      213: -7169166047391779752
+    second: '!tf_insidebelly_tentacle_1_43'
+  - first:
+      213: 6033445276377144876
+    second: '!tf_insidebelly_tentacle_1_44'
+  - first:
+      213: 5370139119007024828
+    second: '!tf_insidebelly_tentacle_1_45'
+  - first:
+      213: 2601811934207440653
+    second: '!tf_insidebelly_tentacle_1_46'
+  - first:
+      213: 6232910609586435784
+    second: '!tf_insidebelly_tentacle_1_47'
+  - first:
+      213: 2496674762507567084
+    second: '!tf_insidebelly_tentacle_1_48'
+  - first:
+      213: 8686909240695706026
+    second: '!tf_insidebelly_tentacle_1_49'
+  - first:
+      213: -2075808736190887887
+    second: '!tf_insidebelly_tentacle_1_50'
+  - first:
+      213: -3298792244629431180
+    second: '!tf_insidebelly_tentacle_1_51'
+  - first:
+      213: 3726493294476970828
+    second: '!tf_insidebelly_tentacle_1_52'
+  - first:
+      213: 9153685031931953078
+    second: '!tf_insidebelly_tentacle_1_53'
+  - first:
+      213: -844391526177670640
+    second: '!tf_insidebelly_tentacle_1_54'
+  - first:
+      213: 9119417359340595391
+    second: '!tf_insidebelly_tentacle_1_55'
+  - first:
+      213: -5082497781257162307
+    second: '!tf_insidebelly_tentacle_1_56'
+  - first:
+      213: 191061838194759839
+    second: '!tf_insidebelly_tentacle_1_57'
+  - first:
+      213: 9124306420020313729
+    second: '!tf_insidebelly_tentacle_1_58'
+  - first:
+      213: -4902631776759853616
+    second: '!tf_insidebelly_tentacle_1_59'
+  - first:
+      213: 4665859507070656870
+    second: '!tf_insidebelly_tentacle_1_60'
+  - first:
+      213: -8019303284504367984
+    second: '!tf_insidebelly_tentacle_1_61'
+  - first:
+      213: -5563216297855802710
+    second: '!tf_insidebelly_tentacle_1_62'
+  - first:
+      213: 4426374543304893968
+    second: '!tf_insidebelly_tentacle_1_63'
+  - first:
+      213: -7862256700395835308
+    second: '!tf_insidebelly_tentacle_1_64'
+  - first:
+      213: 8164555055093087147
+    second: '!tf_insidebelly_tentacle_1_65'
+  - first:
+      213: 7900097338330883518
+    second: '!tf_insidebelly_tentacle_1_66'
+  - first:
+      213: 8232485499252842186
+    second: '!tf_insidebelly_tentacle_1_67'
+  - first:
+      213: 949309808660130358
+    second: '!tf_insidebelly_tentacle_1_68'
+  - first:
+      213: -4521749864552768871
+    second: '!tf_insidebelly_tentacle_1_69'
+  - first:
+      213: -4652847419136560029
+    second: '!tf_insidebelly_tentacle_1_70'
+  - first:
+      213: 8005233568991840072
+    second: '!tf_insidebelly_tentacle_1_71'
+  - first:
+      213: 2213449916484530969
+    second: '!tf_insidebelly_tentacle_1_72'
+  - first:
+      213: 339243100512082296
+    second: '!tf_insidebelly_tentacle_1_73'
+  - first:
+      213: 705310277764605807
+    second: '!tf_insidebelly_tentacle_1_74'
+  - first:
+      213: -3923584960287096444
+    second: '!tf_insidebelly_tentacle_1_75'
+  - first:
+      213: -688174213286069533
+    second: '!tf_insidebelly_tentacle_1_76'
+  - first:
+      213: -5439870358745640232
+    second: '!tf_insidebelly_tentacle_1_77'
+  - first:
+      213: 7023775409065729395
+    second: '!tf_insidebelly_tentacle_1_78'
+  - first:
+      213: 6153597405731769669
+    second: '!tf_insidebelly_tentacle_1_79'
+  - first:
+      213: -8880038369334352225
+    second: '!tf_insidebelly_tentacle_1_80'
+  - first:
+      213: -7881462439490137384
+    second: '!tf_insidebelly_tentacle_1_81'
+  - first:
+      213: -4439501878195408929
+    second: '!tf_insidebelly_tentacle_1_82'
+  - first:
+      213: 1463202603017525130
+    second: '!tf_insidebelly_tentacle_1_83'
+  - first:
+      213: -5016018786180425285
+    second: '!tf_insidebelly_tentacle_1_84'
+  - first:
+      213: 7222535599142404038
+    second: '!tf_insidebelly_tentacle_1_85'
+  - first:
+      213: -8614835639078272371
+    second: '!tf_insidebelly_tentacle_1_86'
+  - first:
+      213: -8222513755128661072
+    second: '!tf_insidebelly_tentacle_1_87'
+  - first:
+      213: 2069205952354748882
+    second: '!tf_insidebelly_tentacle_1_88'
+  - first:
+      213: 4987074482592174851
+    second: '!tf_insidebelly_tentacle_1_89'
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_0'
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 223
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a0d35b969883c00800000000000000
+      internalID: 880604814256179819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_1'
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 223
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132f43cc3a75f8b20800000000000000
+      internalID: 3138823826317832753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_2'
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 223
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1759fc0041c517ad0800000000000000
+      internalID: -2706280660090251919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_3'
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 223
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860062a037d82ca20800000000000000
+      internalID: 3081180620305858664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_4'
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 223
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8baa027f709bedcf0800000000000000
+      internalID: -225539487459923272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_5'
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 223
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af3e3c566b1d8870800000000000000
+      internalID: 8686629382715752352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_6'
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 225
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e594e1024d94dce50800000000000000
+      internalID: 6831197385211660638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_7'
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 225
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a2dce2e48d9b820800000000000000
+      internalID: 2934614462512835209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_8'
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 225
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c44bb9dd5974cef0800000000000000
+      internalID: -88812648648719161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_9'
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 225
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2798a28f07636f30800000000000000
+      internalID: 4567607763398072110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_10'
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 225
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f52489eee974cce0800000000000000
+      internalID: -1385848718296341000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_11'
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 225
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4847eb2541bb0fed0800000000000000
+      internalID: -2382198506917038972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_12'
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 191
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67103abc28011b890800000000000000
+      internalID: -7444150555118468746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_13'
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 191
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0290a4d1d199840800000000000000
+      internalID: 5231244453800911099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_14'
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 191
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64edbfaae7b90350800000000000000
+      internalID: 5983515798537102447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_15'
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 191
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05611ac4889cde350800000000000000
+      internalID: 6047711461866804816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_16'
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 191
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb323f98e6de217f0800000000000000
+      internalID: -643190737743961156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_17'
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 191
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942e5b4d58fbfc420800000000000000
+      internalID: 2652549287064756809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_18'
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 193
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850c3e94fdf15c920800000000000000
+      internalID: 3009846969844875352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_19'
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 193
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286e768d12c3b0d80800000000000000
+      internalID: -8283460973555620222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_20'
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 193
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f14df43a786c3940800000000000000
+      internalID: 5277207737455690231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_21'
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 193
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bf42033299c2830800000000000000
+      internalID: 4047778541509868363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_22'
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 193
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e87df9ab3714470800000000000000
+      internalID: 8377104027268648592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_23'
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 193
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e122ae45e12fec580800000000000000
+      internalID: -8804834009375170018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_24'
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 159
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bfc1c06ce466d90800000000000000
+      internalID: -7104904749616661691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_25'
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 159
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e7c9720ea50dbc0800000000000000
+      internalID: -3760405770070622571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_26'
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 159
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf6ca248c26f1a70800000000000000
+      internalID: 8799860809156816840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_27'
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 127
+        width: 11
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61deb44909fc1e20800000000000000
+      internalID: 3322804443295961455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_28'
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 127
+        width: 11
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf041676e901b1c20800000000000000
+      internalID: 3178152234565320956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_29'
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 127
+        width: 11
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8307a8fa271fe39d0800000000000000
+      internalID: -2792529244049477576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_30'
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 161
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecb3221a39e82cd0800000000000000
+      internalID: -2582557950675272466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_31'
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 161
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa0e2002079b2d10800000000000000
+      internalID: 2101939685947214589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_32'
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 161
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6606686f0a1fc4e90800000000000000
+      internalID: -7039986443853864858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_33'
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 161
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e03402db7ed04410800000000000000
+      internalID: 1459410902653874408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_34'
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 161
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f426e83625dc1290800000000000000
+      internalID: -7918219684684094218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_35'
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 161
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81c954f4f8dfb920800000000000000
+      internalID: 3008361622689923470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_36'
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 127
+        width: 11
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b185c6a52e7075da0800000000000000
+      internalID: -5956283313413138405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_37'
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 127
+        width: 11
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a67de83f749ffb90800000000000000
+      internalID: -7205877604632660311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_38'
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 127
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305a17ed123d96e60800000000000000
+      internalID: 7956122359146063107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_39'
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 129
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6f41084ae9dc520800000000000000
+      internalID: 2724007778989700829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_40'
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 129
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82532da50ce035bd0800000000000000
+      internalID: -2642752337016113880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_41'
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 129
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ccf164447cfed640800000000000000
+      internalID: 5106796603778399430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_42'
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 129
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53a929351aee3840800000000000000
+      internalID: 5205855596161114975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_43'
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 129
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854fb69b671028c90800000000000000
+      internalID: -7169166047391779752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_44'
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 129
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ed736238a1bb350800000000000000
+      internalID: 6033445276377144876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_45'
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 95
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6c7d69311968a40800000000000000
+      internalID: 5370139119007024828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_46'
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 95
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d077ece4b2e7b1420800000000000000
+      internalID: 2601811934207440653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_47'
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 95
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6b9211d2fbf7650800000000000000
+      internalID: 6232910609586435784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_48'
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 95
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef32f2f778f5a220800000000000000
+      internalID: 2496674762507567084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_49'
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 95
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1d9bfdde91e8870800000000000000
+      internalID: 8686909240695706026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_50'
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 95
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13880b9d3fe3133e0800000000000000
+      internalID: -2075808736190887887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_51'
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 97
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c9c076ee55832d0800000000000000
+      internalID: -3298792244629431180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_52'
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 97
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4bcc2358e927b330800000000000000
+      internalID: 3726493294476970828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_53'
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 97
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf3d1ac90c680f70800000000000000
+      internalID: 9153685031931953078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_54'
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 97
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a74d6716e1844f0800000000000000
+      internalID: -844391526177670640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_55'
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 97
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8e60685cdae8e70800000000000000
+      internalID: 9119417359340595391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_56'
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 97
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1b47832375779b0800000000000000
+      internalID: -5082497781257162307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_57'
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 63
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f985bb3cab9c6a200800000000000000
+      internalID: 191061838194759839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_58'
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 63
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e702ba85c00ae70800000000000000
+      internalID: 9124306420020313729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_59'
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 63
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ddcfa1df5a56fbb0800000000000000
+      internalID: -4902631776759853616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_60'
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 63
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66163da308670c040800000000000000
+      internalID: 4665859507070656870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_61'
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 63
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c6efc9626b5b090800000000000000
+      internalID: -8019303284504367984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_62'
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 63
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa224a5904c7bc2b0800000000000000
+      internalID: -5563216297855802710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_63'
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 65
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0162588f134ad6d30800000000000000
+      internalID: 4426374543304893968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_64'
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 65
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450b8ffdf27a3e290800000000000000
+      internalID: -7862256700395835308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_65'
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 65
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab71ff90935e4170800000000000000
+      internalID: 8164555055093087147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_66'
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 65
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5a8363ca8c2ad60800000000000000
+      internalID: 7900097338330883518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_67'
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 65
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace1589a1f9af3270800000000000000
+      internalID: 8232485499252842186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_68'
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 65
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a2bf6cd30ac2d00800000000000000
+      internalID: 949309808660130358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_69'
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 31
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a592894748f31c0800000000000000
+      internalID: -4521749864552768871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_70'
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 31
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364b5449ce3cd6fb0800000000000000
+      internalID: -4652847419136560029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_71'
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 31
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8478ac7748d481f60800000000000000
+      internalID: 8005233568991840072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_72'
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 0
+        width: 11
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913bd20c8f0c7be10800000000000000
+      internalID: 2213449916484530969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_73'
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 0
+        width: 11
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87956827dcb35b400800000000000000
+      internalID: 339243100512082296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_74'
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 11
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f676792f5f3c9c900800000000000000
+      internalID: 705310277764605807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_75'
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 33
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481c5044440ac89c0800000000000000
+      internalID: -3923584960287096444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_76'
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 33
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eaff79f23d1376f0800000000000000
+      internalID: -688174213286069533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_77'
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 33
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d21acafab2b184b0800000000000000
+      internalID: -5439870358745640232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_78'
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 33
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d9c7f5586797160800000000000000
+      internalID: 7023775409065729395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_79'
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 33
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d4863cc38f56550800000000000000
+      internalID: 6153597405731769669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_80'
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 33
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f96acfbc624c3c480800000000000000
+      internalID: -8880038369334352225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_81'
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d25b974bab6f9290800000000000000
+      internalID: -7881462439490137384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_82'
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 0
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfab723098b362c0800000000000000
+      internalID: -4439501878195408929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_83'
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 0
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87594bd3075e4410800000000000000
+      internalID: 1463202603017525130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_84'
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9970f6d75836ab0800000000000000
+      internalID: -5016018786180425285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_85'
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cffe7c5cd99b3460800000000000000
+      internalID: 7222535599142404038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_86'
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 1
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d824d5e21a4f17880800000000000000
+      internalID: -8614835639078272371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_87'
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbfac0fd43c3ed80800000000000000
+      internalID: -8222513755128661072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_88'
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d98a3db9db47bc10800000000000000
+      internalID: 2069205952354748882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!tf_insidebelly_tentacle_1_89'
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303525bb1d5a53540800000000000000
+      internalID: 4987074482592174851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      '!tf_insidebelly_tentacle_1_0': 880604814256179819
+      '!tf_insidebelly_tentacle_1_1': 3138823826317832753
+      '!tf_insidebelly_tentacle_1_10': -1385848718296341000
+      '!tf_insidebelly_tentacle_1_11': -2382198506917038972
+      '!tf_insidebelly_tentacle_1_12': -7444150555118468746
+      '!tf_insidebelly_tentacle_1_13': 5231244453800911099
+      '!tf_insidebelly_tentacle_1_14': 5983515798537102447
+      '!tf_insidebelly_tentacle_1_15': 6047711461866804816
+      '!tf_insidebelly_tentacle_1_16': -643190737743961156
+      '!tf_insidebelly_tentacle_1_17': 2652549287064756809
+      '!tf_insidebelly_tentacle_1_18': 3009846969844875352
+      '!tf_insidebelly_tentacle_1_19': -8283460973555620222
+      '!tf_insidebelly_tentacle_1_2': -2706280660090251919
+      '!tf_insidebelly_tentacle_1_20': 5277207737455690231
+      '!tf_insidebelly_tentacle_1_21': 4047778541509868363
+      '!tf_insidebelly_tentacle_1_22': 8377104027268648592
+      '!tf_insidebelly_tentacle_1_23': -8804834009375170018
+      '!tf_insidebelly_tentacle_1_24': -7104904749616661691
+      '!tf_insidebelly_tentacle_1_25': -3760405770070622571
+      '!tf_insidebelly_tentacle_1_26': 8799860809156816840
+      '!tf_insidebelly_tentacle_1_27': 3322804443295961455
+      '!tf_insidebelly_tentacle_1_28': 3178152234565320956
+      '!tf_insidebelly_tentacle_1_29': -2792529244049477576
+      '!tf_insidebelly_tentacle_1_3': 3081180620305858664
+      '!tf_insidebelly_tentacle_1_30': -2582557950675272466
+      '!tf_insidebelly_tentacle_1_31': 2101939685947214589
+      '!tf_insidebelly_tentacle_1_32': -7039986443853864858
+      '!tf_insidebelly_tentacle_1_33': 1459410902653874408
+      '!tf_insidebelly_tentacle_1_34': -7918219684684094218
+      '!tf_insidebelly_tentacle_1_35': 3008361622689923470
+      '!tf_insidebelly_tentacle_1_36': -5956283313413138405
+      '!tf_insidebelly_tentacle_1_37': -7205877604632660311
+      '!tf_insidebelly_tentacle_1_38': 7956122359146063107
+      '!tf_insidebelly_tentacle_1_39': 2724007778989700829
+      '!tf_insidebelly_tentacle_1_4': -225539487459923272
+      '!tf_insidebelly_tentacle_1_40': -2642752337016113880
+      '!tf_insidebelly_tentacle_1_41': 5106796603778399430
+      '!tf_insidebelly_tentacle_1_42': 5205855596161114975
+      '!tf_insidebelly_tentacle_1_43': -7169166047391779752
+      '!tf_insidebelly_tentacle_1_44': 6033445276377144876
+      '!tf_insidebelly_tentacle_1_45': 5370139119007024828
+      '!tf_insidebelly_tentacle_1_46': 2601811934207440653
+      '!tf_insidebelly_tentacle_1_47': 6232910609586435784
+      '!tf_insidebelly_tentacle_1_48': 2496674762507567084
+      '!tf_insidebelly_tentacle_1_49': 8686909240695706026
+      '!tf_insidebelly_tentacle_1_5': 8686629382715752352
+      '!tf_insidebelly_tentacle_1_50': -2075808736190887887
+      '!tf_insidebelly_tentacle_1_51': -3298792244629431180
+      '!tf_insidebelly_tentacle_1_52': 3726493294476970828
+      '!tf_insidebelly_tentacle_1_53': 9153685031931953078
+      '!tf_insidebelly_tentacle_1_54': -844391526177670640
+      '!tf_insidebelly_tentacle_1_55': 9119417359340595391
+      '!tf_insidebelly_tentacle_1_56': -5082497781257162307
+      '!tf_insidebelly_tentacle_1_57': 191061838194759839
+      '!tf_insidebelly_tentacle_1_58': 9124306420020313729
+      '!tf_insidebelly_tentacle_1_59': -4902631776759853616
+      '!tf_insidebelly_tentacle_1_6': 6831197385211660638
+      '!tf_insidebelly_tentacle_1_60': 4665859507070656870
+      '!tf_insidebelly_tentacle_1_61': -8019303284504367984
+      '!tf_insidebelly_tentacle_1_62': -5563216297855802710
+      '!tf_insidebelly_tentacle_1_63': 4426374543304893968
+      '!tf_insidebelly_tentacle_1_64': -7862256700395835308
+      '!tf_insidebelly_tentacle_1_65': 8164555055093087147
+      '!tf_insidebelly_tentacle_1_66': 7900097338330883518
+      '!tf_insidebelly_tentacle_1_67': 8232485499252842186
+      '!tf_insidebelly_tentacle_1_68': 949309808660130358
+      '!tf_insidebelly_tentacle_1_69': -4521749864552768871
+      '!tf_insidebelly_tentacle_1_7': 2934614462512835209
+      '!tf_insidebelly_tentacle_1_70': -4652847419136560029
+      '!tf_insidebelly_tentacle_1_71': 8005233568991840072
+      '!tf_insidebelly_tentacle_1_72': 2213449916484530969
+      '!tf_insidebelly_tentacle_1_73': 339243100512082296
+      '!tf_insidebelly_tentacle_1_74': 705310277764605807
+      '!tf_insidebelly_tentacle_1_75': -3923584960287096444
+      '!tf_insidebelly_tentacle_1_76': -688174213286069533
+      '!tf_insidebelly_tentacle_1_77': -5439870358745640232
+      '!tf_insidebelly_tentacle_1_78': 7023775409065729395
+      '!tf_insidebelly_tentacle_1_79': 6153597405731769669
+      '!tf_insidebelly_tentacle_1_8': -88812648648719161
+      '!tf_insidebelly_tentacle_1_80': -8880038369334352225
+      '!tf_insidebelly_tentacle_1_81': -7881462439490137384
+      '!tf_insidebelly_tentacle_1_82': -4439501878195408929
+      '!tf_insidebelly_tentacle_1_83': 1463202603017525130
+      '!tf_insidebelly_tentacle_1_84': -5016018786180425285
+      '!tf_insidebelly_tentacle_1_85': 7222535599142404038
+      '!tf_insidebelly_tentacle_1_86': -8614835639078272371
+      '!tf_insidebelly_tentacle_1_87': -8222513755128661072
+      '!tf_insidebelly_tentacle_1_88': 2069205952354748882
+      '!tf_insidebelly_tentacle_1_89': 4987074482592174851
+      '!tf_insidebelly_tentacle_1_9': 4567607763398072110
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

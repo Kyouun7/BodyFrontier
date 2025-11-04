@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: e5ee007fe0e19794c8ed052d914f50dc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9129464487194199179
+    second: giantworm_1_3x_0
+  - first:
+      213: -8117393701768441765
+    second: giantworm_1_3x_1
+  - first:
+      213: -6229215844285839181
+    second: giantworm_1_3x_2
+  - first:
+      213: -1784351274912382104
+    second: giantworm_1_3x_3
+  - first:
+      213: -5831377336676453641
+    second: giantworm_1_3x_4
+  - first:
+      213: -4511591158036714426
+    second: giantworm_1_3x_5
+  - first:
+      213: -2714791952792444771
+    second: giantworm_1_3x_6
+  - first:
+      213: 157929231384352807
+    second: giantworm_1_3x_7
+  - first:
+      213: 3537196654898807737
+    second: giantworm_1_3x_8
+  - first:
+      213: -1933473312291349932
+    second: giantworm_1_3x_9
+  - first:
+      213: -1418759969255636191
+    second: giantworm_1_3x_10
+  - first:
+      213: 3689706574333355226
+    second: giantworm_1_3x_11
+  - first:
+      213: -7738858206041535075
+    second: giantworm_1_3x_12
+  - first:
+      213: 3589300233740176182
+    second: giantworm_1_3x_13
+  - first:
+      213: 6255262158884063588
+    second: giantworm_1_3x_14
+  - first:
+      213: -7748439580247235004
+    second: giantworm_1_3x_15
+  - first:
+      213: -805211664908061640
+    second: giantworm_1_3x_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: giantworm_1_3x_0
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 1049
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57bfe3b3b60ad4180800000000000000
+      internalID: -9129464487194199179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_1
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1049
+        width: 68
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b505910af69395f80800000000000000
+      internalID: -8117393701768441765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_2
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1049
+        width: 74
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b88b1481316d89a0800000000000000
+      internalID: -6229215844285839181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_3
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 1019
+        width: 134
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863055828f5bc37e0800000000000000
+      internalID: -1784351274912382104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_4
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 905
+        width: 56
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2f2205539c21fa0800000000000000
+      internalID: -5831377336676453641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_5
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 905
+        width: 68
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cad65cebb9361c0800000000000000
+      internalID: -4511591158036714426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_6
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 899
+        width: 86
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90a7be3a1f135ad0800000000000000
+      internalID: -2714791952792444771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_7
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 875
+        width: 134
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72890589cc3113200800000000000000
+      internalID: 157929231384352807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_8
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 761
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b381f3ed95a61130800000000000000
+      internalID: 3537196654898807737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_9
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 761
+        width: 68
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a1d26344cea25e0800000000000000
+      internalID: -1933473312291349932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_10
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 743
+        width: 122
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12349fa235d8f4ce0800000000000000
+      internalID: -1418759969255636191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_11
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 731
+        width: 134
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad420989498743330800000000000000
+      internalID: 3689706574333355226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_12
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 617
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d07cdb67d0a9490800000000000000
+      internalID: -7738858206041535075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_13
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 617
+        width: 68
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b4f40bb81cfc130800000000000000
+      internalID: 3589300233740176182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_14
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 587
+        width: 134
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4694a3daac72fc650800000000000000
+      internalID: 6255262158884063588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_15
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 587
+        width: 134
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44669c73143087490800000000000000
+      internalID: -7748439580247235004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giantworm_1_3x_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1728
+        height: 577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8347728c14053d4f0800000000000000
+      internalID: -805211664908061640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      giantworm_1_3x_0: -9129464487194199179
+      giantworm_1_3x_1: -8117393701768441765
+      giantworm_1_3x_10: -1418759969255636191
+      giantworm_1_3x_11: 3689706574333355226
+      giantworm_1_3x_12: -7738858206041535075
+      giantworm_1_3x_13: 3589300233740176182
+      giantworm_1_3x_14: 6255262158884063588
+      giantworm_1_3x_15: -7748439580247235004
+      giantworm_1_3x_16: -805211664908061640
+      giantworm_1_3x_2: -6229215844285839181
+      giantworm_1_3x_3: -1784351274912382104
+      giantworm_1_3x_4: -5831377336676453641
+      giantworm_1_3x_5: -4511591158036714426
+      giantworm_1_3x_6: -2714791952792444771
+      giantworm_1_3x_7: 157929231384352807
+      giantworm_1_3x_8: 3537196654898807737
+      giantworm_1_3x_9: -1933473312291349932
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

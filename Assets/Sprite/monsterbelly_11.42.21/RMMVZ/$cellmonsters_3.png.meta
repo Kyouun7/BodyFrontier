@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: c0e1b89de05b5244fb4e8bb8450b1875
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4658270204269873532
+    second: $cellmonsters_3_0
+  - first:
+      213: 3308898940361934331
+    second: $cellmonsters_3_1
+  - first:
+      213: 8308134821777870389
+    second: $cellmonsters_3_2
+  - first:
+      213: -576717440508690011
+    second: $cellmonsters_3_3
+  - first:
+      213: -6566328812567671093
+    second: $cellmonsters_3_4
+  - first:
+      213: 267675256542392059
+    second: $cellmonsters_3_5
+  - first:
+      213: -3018082931918737398
+    second: $cellmonsters_3_6
+  - first:
+      213: 544199943912028916
+    second: $cellmonsters_3_7
+  - first:
+      213: 1957779868495150048
+    second: $cellmonsters_3_8
+  - first:
+      213: -8352335655330746785
+    second: $cellmonsters_3_9
+  - first:
+      213: -3601826977805425872
+    second: $cellmonsters_3_10
+  - first:
+      213: -3464577019830708258
+    second: $cellmonsters_3_11
+  - first:
+      213: 6973625578188753237
+    second: $cellmonsters_3_12
+  - first:
+      213: -1510474166594891957
+    second: $cellmonsters_3_13
+  - first:
+      213: -5128792078896842916
+    second: $cellmonsters_3_14
+  - first:
+      213: 1206618966062121894
+    second: $cellmonsters_3_15
+  - first:
+      213: -4202196057046044591
+    second: $cellmonsters_3_16
+  - first:
+      213: 6608977824194421096
+    second: $cellmonsters_3_17
+  - first:
+      213: -5635739335405343440
+    second: $cellmonsters_3_18
+  - first:
+      213: 6246200647717130219
+    second: $cellmonsters_3_19
+  - first:
+      213: 8397100797000197993
+    second: $cellmonsters_3_20
+  - first:
+      213: 4894293774383730602
+    second: $cellmonsters_3_21
+  - first:
+      213: -5569202545851522227
+    second: $cellmonsters_3_22
+  - first:
+      213: 5265951339076394891
+    second: $cellmonsters_3_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: $cellmonsters_3_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 458
+        width: 98
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48635b60eef7a5fb0800000000000000
+      internalID: -4658270204269873532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_1
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 461
+        width: 98
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf580f11e029bed20800000000000000
+      internalID: 3308898940361934331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_2
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 464
+        width: 98
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e8f1e1a9c6c4370800000000000000
+      internalID: 8308134821777870389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_3
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 437
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a105be1b861ff7f0800000000000000
+      internalID: -576717440508690011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_4
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 437
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcecd702cb6bfd4a0800000000000000
+      internalID: -6566328812567671093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_5
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 437
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfeee554a39f6b300800000000000000
+      internalID: 267675256542392059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_6
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 314
+        width: 98
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00705c509d9d16d0800000000000000
+      internalID: -3018082931918737398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_7
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 317
+        width: 98
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4faf9a737f26d8700800000000000000
+      internalID: 544199943912028916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_8
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 320
+        width: 98
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb701aea6e6b2b10800000000000000
+      internalID: 1957779868495150048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_9
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 293
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e6e2b59fa861c80800000000000000
+      internalID: -8352335655330746785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_10
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 293
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0332d7d627db30ec0800000000000000
+      internalID: -3601826977805425872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_11
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 293
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7520c7e895befc0800000000000000
+      internalID: -3464577019830708258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_12
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 167
+        width: 104
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559c488f38b47c060800000000000000
+      internalID: 6973625578188753237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_13
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 170
+        width: 104
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f05b19fb7b90be0800000000000000
+      internalID: -1510474166594891957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_14
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 173
+        width: 104
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57348a17ced2d8b0800000000000000
+      internalID: -5128792078896842916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_15
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 149
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3c1638e85ceb010800000000000000
+      internalID: 1206618966062121894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_16
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 149
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150393743fccea5c0800000000000000
+      internalID: -4202196057046044591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_17
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 149
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861ea83b05ec7bb50800000000000000
+      internalID: 6608977824194421096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_18
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 20
+        width: 104
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03de7721fe4d9c1b0800000000000000
+      internalID: -5635739335405343440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_19
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 23
+        width: 104
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef8ef23566fea650800000000000000
+      internalID: 6246200647717130219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_20
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 26
+        width: 104
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967a8546fae788470800000000000000
+      internalID: 8397100797000197993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_21
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 5
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf4c88b1460ce340800000000000000
+      internalID: 4894293774383730602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_22
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 5
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43a15c9ac736b2b0800000000000000
+      internalID: -5569202545851522227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: $cellmonsters_3_23
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 5
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f142ab7da641940800000000000000
+      internalID: 5265951339076394891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      $cellmonsters_3_0: -4658270204269873532
+      $cellmonsters_3_1: 3308898940361934331
+      $cellmonsters_3_10: -3601826977805425872
+      $cellmonsters_3_11: -3464577019830708258
+      $cellmonsters_3_12: 6973625578188753237
+      $cellmonsters_3_13: -1510474166594891957
+      $cellmonsters_3_14: -5128792078896842916
+      $cellmonsters_3_15: 1206618966062121894
+      $cellmonsters_3_16: -4202196057046044591
+      $cellmonsters_3_17: 6608977824194421096
+      $cellmonsters_3_18: -5635739335405343440
+      $cellmonsters_3_19: 6246200647717130219
+      $cellmonsters_3_2: 8308134821777870389
+      $cellmonsters_3_20: 8397100797000197993
+      $cellmonsters_3_21: 4894293774383730602
+      $cellmonsters_3_22: -5569202545851522227
+      $cellmonsters_3_23: 5265951339076394891
+      $cellmonsters_3_3: -576717440508690011
+      $cellmonsters_3_4: -6566328812567671093
+      $cellmonsters_3_5: 267675256542392059
+      $cellmonsters_3_6: -3018082931918737398
+      $cellmonsters_3_7: 544199943912028916
+      $cellmonsters_3_8: 1957779868495150048
+      $cellmonsters_3_9: -8352335655330746785
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
