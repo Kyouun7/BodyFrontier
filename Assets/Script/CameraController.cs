@@ -6,7 +6,12 @@ public class CameraController : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        playerTransform = FindFirstObjectByType<PlayerController>().transform;
+        if(playerTransform == null)
+        {
+            var player = FindFirstObjectByType<PlayerController>();
+            if (player != null) playerTransform = player.transform;
+            else return;
+        }
     }
 
     // Update is called once per frame
